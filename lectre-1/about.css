@@ -1,0 +1,13 @@
+body{
+    width: 100%;
+}
+.mt-nav{
+    background-color: burlywood;
+}
+.nav-item{
+    background-color: blueviolet;
+}
+.navbar-nav  .nav-item  .active{
+    background-color: tomato;
+    color: blue ;
+}
